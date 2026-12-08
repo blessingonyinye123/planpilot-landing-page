@@ -2,6 +2,8 @@
 1. Design System Tokens (CSS Custom Properties)
    ========================================================================== */
 :root {
+  color-scheme: light dark;
+
   /* Color Palette */
   --bg-page: #f8fafc;
   --bg-surface: #ffffff;
@@ -802,23 +804,35 @@ ul {
     width: 44px;
     height: 44px;
     padding: 0 10px;
-    background: transparent;
     background-color: transparent;
-    color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    border: 1px solid var(--border-strong);
     border-radius: var(--radius-sm);
     cursor: pointer;
   }
 
-  .nav-toggle span,
-  header .navbar button.nav-toggle span,
-  header .navbar .nav-toggle span {
+  .nav-toggle span {
     display: block;
     width: 24px;
     height: 2px;
-    background: #ffffff;
+    background-color: #0f172a;
+    border-radius: 2px;
+  }
+}
+
+@media (max-width: 768px) and (prefers-color-scheme: dark) {
+  .site-header {
+    background-color: rgba(15, 23, 42, 0.95);
+    border-bottom-color: rgba(255, 255, 255, 0.14);
+  }
+
+  .nav-toggle,
+  .nav-toggle:hover,
+  .nav-toggle:focus,
+  .nav-toggle:active {
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+
+  .nav-toggle span {
     background-color: #ffffff;
-    background-image: none;
-    opacity: 1;
   }
 }
