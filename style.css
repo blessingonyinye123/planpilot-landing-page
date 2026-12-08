@@ -799,3 +799,22 @@ ul {
   height: 2px;
   background-color: #111827;
 }
+
+.nav-toggle,
+.nav-toggle:hover,
+.nav-toggle:focus {
+  background-color: transparent !important;
+}
+
+.nav-toggle span {
+  display: block !important;
+  width: 24px !important;
+  height: 2px !important;
+  background-color: #ffffff !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  .nav-toggle span {
+    background-color: #ffffff !important;
+  }
+}
