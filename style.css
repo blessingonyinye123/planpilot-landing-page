@@ -830,4 +830,10 @@ ul {
     background: #ffffff !important;
     background-color: #ffffff !important;
   }
+}@media (max-width: 768px) and (prefers-color-scheme: dark) {
+  header .navbar button.nav-toggle span,
+  header .navbar .nav-toggle span {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+  }
 }
