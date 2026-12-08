@@ -1,5 +1,5 @@
 /* ==========================================================================
-   1. Design System Tokens (CSS Custom Properties)
+1. Design System Tokens (CSS Custom Properties)
    ========================================================================== */
 :root {
   /* Color Palette */
@@ -54,7 +54,7 @@
 }
 
 /* ==========================================================================
-   2. Reset & Overflow Protection (320px+ Safe)
+2. Reset & Overflow Protection (320px+ Safe)
    ========================================================================== */
 *,
 *::before,
@@ -113,7 +113,7 @@ ul {
 }
 
 /* ==========================================================================
-   3. Shared Layout & Buttons
+3. Shared Layout & Buttons
    ========================================================================== */
 .container {
   width: 100%;
@@ -208,7 +208,7 @@ ul {
 }
 
 /* ==========================================================================
-   4. Header & Navigation
+4. Header & Navigation
    ========================================================================== */
 .site-header {
   position: sticky;
@@ -243,6 +243,7 @@ ul {
   display: inline-flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
   gap: 5px;
   width: 44px;
   height: 44px;
@@ -255,7 +256,7 @@ ul {
 
 .nav-toggle span {
   display: block;
-  width: 100%;
+  width: 24px;
   height: 2px;
   background-color: var(--text-primary);
   border-radius: 2px;
@@ -309,7 +310,7 @@ ul {
 }
 
 /* ==========================================================================
-   5. Hero Section
+5. Hero Section
    ========================================================================== */
 .hero {
   display: grid;
@@ -405,7 +406,7 @@ ul {
 }
 
 /* ==========================================================================
-   6. Features Grid Section
+6. Features Grid Section
    ========================================================================== */
 .features {
   background-color: var(--bg-surface);
@@ -448,7 +449,7 @@ ul {
 }
 
 /* ==========================================================================
-   7. Pricing Cards Section
+7. Pricing Cards Section
    ========================================================================== */
 .pricing-grid {
   display: grid;
@@ -556,7 +557,7 @@ ul {
 }
 
 /* ==========================================================================
-   8. Testimonials Section
+8. Testimonials Section
    ========================================================================== */
 .testimonials {
   background-color: var(--bg-subtle);
@@ -606,7 +607,7 @@ ul {
 }
 
 /* ==========================================================================
-   9. Sign-Up CTA Section
+9. Sign-Up CTA Section
    ========================================================================== */
 .signup-box {
   max-width: 720px;
@@ -659,7 +660,7 @@ ul {
 }
 
 /* ==========================================================================
-   10. Footer
+10. Footer
    ========================================================================== */
 .site-footer {
   background-color: var(--bg-footer);
@@ -720,7 +721,7 @@ ul {
 }
 
 /* ==========================================================================
-   11. Responsive Breakpoints (Tablet >= 768px, Desktop >= 1024px)
+11. Responsive Breakpoints (Tablet >= 768px, Desktop >= 1024px)
    ========================================================================== */
 @media (min-width: 768px) {
   .nav-toggle {
@@ -788,78 +789,36 @@ ul {
   }
 }
 
-.nav-toggle {
-  display: none !important;
-}
-
 @media (max-width: 768px) {
   .nav-toggle,
   .nav-toggle:hover,
   .nav-toggle:focus,
   .nav-toggle:active {
-    display: inline-flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    align-items: center !important;
-    gap: 5px !important;
-    width: 40px !important;
-    height: 40px !important;
-    padding: 6px !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    color: #111827 !important;
-    border: none !important;
-    outline: none !important;
-    box-shadow: none !important;
-    cursor: pointer;
-  }
-
-  .nav-toggle span {
-    display: block !important;
-    width: 24px !important;
-    height: 2px !important;
-    background: #111827 !important;
-    background-color: #111827 !important;
-    opacity: 1 !important;
-  }
-}
-
-@media (max-width: 768px) and (prefers-color-scheme: dark) {
-  button.nav-toggle span,
-  .nav-toggle span {
-    background: #ffffff !important;
-    background-color: #ffffff !important;
-  }
-@media (max-width: 768px) {
-  .nav-toggle,
-  .nav-toggle:hover,
-  .nav-toggle:focus,
-  .nav-toggle:active {
-    display: inline-flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    align-items: center !important;
-    gap: 5px !important;
-    width: 40px !important;
-    height: 40px !important;
-    padding: 6px !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    color: #ffffff !important;
-    border: none !important;
-    outline: none !important;
-    box-shadow: none !important;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 0 10px;
+    background: transparent;
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: var(--radius-sm);
     cursor: pointer;
   }
 
   .nav-toggle span,
   header .navbar button.nav-toggle span,
   header .navbar .nav-toggle span {
-    display: block !important;
-    width: 24px !important;
-    height: 2px !important;
-    background: #ffffff !important;
-    background-color: #ffffff !important;
-    opacity: 1 !important;
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: #ffffff;
+    background-color: #ffffff;
+    background-image: none;
+    opacity: 1;
   }
 }
