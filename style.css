@@ -789,28 +789,21 @@ ul {
 }
 
 .nav-toggle {
-  background-color: transparent;
-  color: #111827;
-}
-
-.nav-toggle span {
-  display: block;
-  width: 24px;
-  height: 2px;
-  background-color: #111827;
-}
-
-.nav-toggle,
-.nav-toggle:hover,
-.nav-toggle:focus {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px;
   background-color: transparent !important;
+  border: none;
+  cursor: pointer;
 }
 
 .nav-toggle span {
   display: block !important;
   width: 24px !important;
   height: 2px !important;
-  background-color: #ffffff !important;
+  background-color: #111827 !important;
 }
 
 @media (prefers-color-scheme: dark) {
