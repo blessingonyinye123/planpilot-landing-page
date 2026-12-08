@@ -823,3 +823,10 @@ ul {
     opacity: 1 !important;
   }
 }
+
+@media (max-width: 768px) and (prefers-color-scheme: dark) {
+  .nav-toggle span {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+  }
+}
