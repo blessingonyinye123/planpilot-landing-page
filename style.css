@@ -789,25 +789,37 @@ ul {
 }
 
 .nav-toggle {
-  display: inline-flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 5px;
-  padding: 6px;
-  background-color: transparent !important;
-  border: none;
-  cursor: pointer;
+  display: none !important;
 }
 
-.nav-toggle span {
-  display: block !important;
-  width: 24px !important;
-  height: 2px !important;
-  background-color: #111827 !important;
-}
+@media (max-width: 768px) {
+  .nav-toggle,
+  .nav-toggle:hover,
+  .nav-toggle:focus,
+  .nav-toggle:active {
+    display: inline-flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 5px !important;
+    width: 40px !important;
+    height: 40px !important;
+    padding: 6px !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #111827 !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    cursor: pointer;
+  }
 
-@media (prefers-color-scheme: dark) {
   .nav-toggle span {
-    background-color: #ffffff !important;
+    display: block !important;
+    width: 24px !important;
+    height: 2px !important;
+    background: #111827 !important;
+    background-color: #111827 !important;
+    opacity: 1 !important;
   }
 }
